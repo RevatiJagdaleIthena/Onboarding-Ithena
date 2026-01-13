@@ -1,0 +1,6 @@
+streamlit
+requests
+langchain-core
+langchain-ollama
+sentence-transformers
+langgraph
